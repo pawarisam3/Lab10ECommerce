@@ -19,6 +19,7 @@ public class InsuranceDecorator extends ShipmentDecorator {
     @Override
     public double getCost() {
         //ค่าประกัน 10% ของราคาสินค้า
-        return super.getCost() + (order.getTotalPrice()*10.0) ;
+        return super.getCost() + (order.getTotalPrice()*0.10) ;
     }
 }
+
